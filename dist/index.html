@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100e18">
+<meta name="description" content="키보드로 로봇을 춤추게 만드는 인터랙티브 댄스 스테이지">
+<title>ROBO GROOVE — 로봇 댄스 스테이지</title>
+<link rel="stylesheet" href="style.css">
+<script src="dance.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand"><span class="brand-icon" aria-hidden="true">◈</span> ROBO<span>GROOVE</span></div>
+  <button class="sound" type="button" id="sound" aria-pressed="false"><span aria-hidden="true">♫</span> 사운드 <strong>OFF</strong></button>
+</header>
+<main>
+  <section class="intro" aria-labelledby="title">
+    <h1 id="title">ROBO <em>GROOVE</em></h1>
+    <p>키를 꾹 누르거나 여러 키를 함께 눌러 보세요.</p>
+  </section>
+  <section class="stage" aria-label="로봇 공연 무대">
+    <div class="truss" aria-hidden="true"></div>
+    <div class="lights" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="floor" aria-hidden="true"></div>
+    <canvas id="robot" aria-label="검은 바이저와 흰색 외장을 한 춤추는 로봇">춤추는 로봇</canvas>
+    <div class="stage-label"><span></span> DANCE STAGE</div>
+    <div class="now" aria-live="polite"><span id="active-key">—</span><strong id="active-move">대기 중</strong></div>
+  </section>
+  <section class="deck" aria-label="댄스 조작">
+    <div class="group">
+      <h2>댄스 동작</h2>
+      <div class="keys">
+        <button type="button" data-code="KeyQ"><kbd>Q</kbd><span>웨이브</span></button>
+        <button type="button" data-code="KeyW"><kbd>W</kbd><span>팝핑</span></button>
+        <button type="button" data-code="KeyE"><kbd>E</kbd><span>스핀</span></button>
+        <button type="button" data-code="KeyR"><kbd>R</kbd><span>댑</span></button>
+      </div>
+    </div>
+    <div class="group">
+      <h2>스텝</h2>
+      <div class="keys">
+        <button type="button" data-code="ArrowLeft"><kbd>←</kbd><span>왼쪽</span></button>
+        <button type="button" data-code="ArrowUp"><kbd>↑</kbd><span>앞으로</span></button>
+        <button type="button" data-code="ArrowDown"><kbd>↓</kbd><span>뒤로</span></button>
+        <button type="button" data-code="ArrowRight"><kbd>→</kbd><span>오른쪽</span></button>
+      </div>
+    </div>
+    <div class="group jump">
+      <h2>점프</h2>
+      <div class="keys"><button type="button" data-code="Space"><kbd>SPACE</kbd><span>파워 점프</span></button></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
